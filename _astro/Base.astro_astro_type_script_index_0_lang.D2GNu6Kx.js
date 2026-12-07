@@ -1,0 +1,1 @@
+import{t as e}from"./src.D14jnua9.js";e(),document.querySelector(`.theme-toggle`)?.addEventListener(`click`,()=>{let e=document.documentElement,t=e.dataset.theme!==`light`;e.dataset.theme=t?`light`:`dark`;try{localStorage.setItem(`theme`,e.dataset.theme)}catch{}});

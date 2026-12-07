@@ -1,0 +1,1 @@
+import{n as e}from"./src.D14jnua9.js";var t=document.querySelector(`[data-product]`)?.dataset.product;t&&e(`product_view`,{product:t});

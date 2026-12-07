@@ -1,0 +1,1 @@
+import{n as e}from"./src.D14jnua9.js";document.querySelectorAll(`form[data-subscribe]`).forEach(t=>{t.addEventListener(`submit`,()=>e(t.dataset.event,{cta:t.dataset.cta,tag:t.dataset.tag}))});
