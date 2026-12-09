@@ -1,0 +1,198 @@
+<!DOCTYPE html><html data-theme="dark" lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Five Levels of AI Ambition: Most People Are Still in the Chat Box | Arthur&#39;s Blog</title><meta name="description" content="From asking questions, to having AI do tasks, to directing multiple agents, there are five levels of using AI. But as models get stronger, what decides how far you go may not be the number of agents. It's whether you can state clearly what you need."><meta name="content-id" content="ai-ambition-levels"><link rel="canonical" href="https://kuanchungfeng.github.io/en/posts/ai-ambition-levels/"><meta property="og:title" content="Five Levels of AI Ambition: Most People Are Still in the Chat Box"><meta property="og:description" content="From asking questions, to having AI do tasks, to directing multiple agents, there are five levels of using AI. But as models get stronger, what decides how far you go may not be the number of agents. It's whether you can state clearly what you need."><meta property="og:type" content="article"><meta property="og:url" content="https://kuanchungfeng.github.io/en/posts/ai-ambition-levels/"><meta property="og:image" content="https://kuanchungfeng.github.io/images/ai-ambition-levels/cover.png"><link rel="alternate" type="application/rss+xml" title="Arthur's Blog" href="/en/index.xml"><link rel="icon" href="/favicon.ico"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@500;600;700;900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet"><script>
+      let th = 'dark'; try { th = localStorage.getItem('theme') || 'dark'; } catch {} document.documentElement.dataset.theme = th;
+    </script><script async src="https://www.googletagmanager.com/gtag/js?id=G-CDQRYXCZBS"></script><script>(function(){const id = "G-CDQRYXCZBS";
+
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          window.gtag = gtag;
+          gtag('js', new Date());
+          gtag('config', id);
+        })();</script><link rel="stylesheet" href="/_astro/Base.DctM4hXl.css"></head><body><a class="skip" href="#main">Skip to content</a><header class="site-header"><div class="wrap"><a class="brand" href="/en/">Arthur's Blog</a><nav class="nav" aria-label="Main"><a href="/en/posts/" aria-current="page">Posts</a><a href="/en/about/">About</a><a href="/en/project/">Projects</a><a href="/en/consulting/">Work with me</a><a href="/posts/ai-ambition-levels/" lang="zh-Hant">中文</a><button class="theme-toggle" type="button" aria-label="Toggle dark mode"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 3a9 9 0 1 0 9 9c0-.5 0-.9-.1-1.4A5.5 5.5 0 0 1 13.4 3.1C12.9 3 12.5 3 12 3Z"></path></svg></button></nav></div></header><main id="main"><div class="progress" aria-hidden="true"></div><header class="article-hero"><div class="wrap article-hero-inner"><a class="kicker" href="/en/tags/ai/"><span class="dot" style="background:#2F5BEA"></span>AI</a><h1>Five Levels of AI Ambition: Most People Are Still in the Chat Box</h1><p class="dek">From asking questions, to having AI do tasks, to directing multiple agents, there are five levels of using AI. But as models get stronger, what decides how far you go may not be the number of agents. It&#39;s whether you can state clearly what you need.</p><p class="byline">By Arthur<span><time datetime="2026-12-08T00:00:00.000Z">Dec 8, 2026</time></span><span>9 min read</span></p></div></header><div class="wrap article-layout"><article data-article><div class="prose"><p>I haven’t written a post in two years. The last one was “<a href="/en/posts/github-copilot-ten-useful-trick/">10 Practical Ways to Use GitHub Copilot</a>” at the end of 2024. Back then, the most useful thing AI did for me was generate a commit message in one click.</p>
+<p>Looking back now, I barely do any of the things in that post by hand anymore. The way I use AI has changed several times over these two years: from asking AI questions, to having it write code, to handing the whole bug-fixing process to an agent, to letting designers and PMs direct agents to build prototypes themselves.</p>
+<p>I can’t go back to writing code line by line. Most of the time, my job is to define the intent clearly, have AI do the work, and then review it. I spend much less time writing code, and much more time figuring out what exactly we want.</p>
+<p>But when I look at the people around me, most of them use AI quite conservatively. Plenty of people keep ChatGPT open all day, and only ever use it to ask questions.</p>
+<p>In this post, I want to look at the five levels of using AI through the lens of ambition, and share one slightly counterintuitive conclusion I ended up with.</p>
+<h2 id="a-scenario">A scenario</h2>
+<p>Say you want to cook dinner for friends this weekend, but you’re not much of a cook. You have five options:</p>
+<table>
+<thead>
+<tr>
+<th>Level</th>
+<th>What you do</th>
+<th>The AI version</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Look up a recipe, shop, and cook it all yourself</td>
+<td>Chat with AI and ask questions</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Ask a friend to cook one of the dishes</td>
+<td>Ask AI to do one task</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Write down your signature dish as a recipe and hire a chef to follow it</td>
+<td>Package your workflow for an agent</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Hire several chefs: one chops, one cooks, one plates</td>
+<td>Multiple agents splitting the work</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Become the restaurant manager, overseeing head chefs who each run a kitchen</td>
+<td>Agent Lead, directing multiple agents at once</td>
+</tr>
+</tbody>
+</table>
+<p>Let’s go through them one level at a time.</p>
+<h2 id="the-five-levels">The five levels</h2>
+<h3 id="level-1-chat-and-ask-questions">Level 1: Chat and ask questions</h3>
+<p>This is how most people use AI. When you don’t know something, you ask. AI answers, you decide whether to use the answer, and then you do the work yourself.</p>
+<p>Here, AI is a smarter search engine. All the judgment and all the execution are still on you.</p>
+<h3 id="level-2-ask-ai-to-do-things">Level 2: Ask AI to do things</h3>
+<p>You stop asking “how do I write this?” and start saying “write it for me.” An email, meeting notes, a piece of code, a slide outline.</p>
+<p>The difference is that you now hand over the <strong>output</strong> to AI, but you still do the <strong>breakdown</strong> yourself. How many steps a task has and what each step involves are still your decisions, and you ask AI to do them one by one.</p>
+<h3 id="level-3-package-your-own-work-for-an-agent">Level 3: Package your own work for an agent</h3>
+<p>This level is a big jump. Instead of giving instructions step by step, you write down the <strong>whole process</strong> and let an agent run it from start to finish.</p>
+<p>For example, I built a bug-fixing agent. A teammate reports a problem in one sentence on Slack, and the agent reproduces it, finds the cause, fixes it, adds tests, and opens an MR for an engineer to review. My job went from “fixing bugs” to “defining how bugs get fixed.”</p>
+<p>The skill you need most here isn’t prompt writing. It’s <strong>being able to describe how you work</strong>. A lot of people get stuck at this level because they’ve never actually written down how they do their own job.</p>
+<h3 id="level-4-multiple-agents-splitting-the-work">Level 4: Multiple agents splitting the work</h3>
+<p>When one agent can’t finish the job, or can’t do it well enough, splitting the work feels natural: one agent researches, one writes, one checks. Just like a kitchen where one person chops, one cooks, and one plates.</p>
+<p>Your role becomes <strong>designing the division of labor</strong>: who does what, who hands off to whom, and how to tell whether what was handed off is right.</p>
+<h3 id="level-5-agent-lead-directing-multiple-agents-at-once">Level 5: Agent Lead, directing multiple agents at once</h3>
+<p>At the top level, you no longer design each agent’s role. You only give the goal and the acceptance criteria, and a coordinating agent (the Agent Lead) decides how many agents to spin up and how to split the work. You only care about the result.</p>
+<p>It’s like a restaurant manager who doesn’t teach the head chef how to chop. They just say, “This weekend’s set menu needs to hit this standard, and here’s the budget.”</p>
+<h2 id="where-is-everyone">Where is everyone?</h2>
+<p>I was curious where people around the world actually are on this ladder, so I looked for data. No survey measures these exact five levels, but put together, the numbers form a clear pyramid:</p>
+<figure class="diagram"><svg viewBox="0 0 800 450" role="img" aria-label="Pyramid of the five levels of using AI: fewer people at each level up"><polygon points="5,400 485,400 456,336 34,336" fill="#9DB2CF"></polygon><text x="245" y="374" text-anchor="middle" class="in">1  Ask questions</text><text x="490" y="374" class="t">49% of ChatGPT messages: questions</text><polygon points="38,328 452,328 423,264 67,264" fill="#5FB3A1"></polygon><text x="245" y="302" text-anchor="middle" class="in">2  Ask AI to do it</text><line x1="445" y1="296" x2="478" y2="296" class="ld"></line><text x="490" y="302" class="t">US workers using AI daily: 16%</text><polygon points="71,256 419,256 390,192 100,192" fill="#E0A84F"></polygon><text x="245" y="230" text-anchor="middle" class="in">3  Hand off to an agent</text><line x1="412" y1="224" x2="478" y2="224" class="ld"></line><text x="490" y="230" class="t">Devs who've used agents: 59%</text><polygon points="104,184 386,184 357,120 133,120" fill="#E07A5F"></polygon><text x="245" y="158" text-anchor="middle" class="in">4  Multiple agents</text><line x1="379" y1="152" x2="478" y2="152" class="ld"></line><text x="490" y="158" class="t">About 30% of them use several</text><polygon points="137,112 353,112 324,48 166,48" fill="#B48EDB"></polygon><text x="245" y="86" text-anchor="middle" class="in">5  Agent Lead</text><line x1="346" y1="80" x2="478" y2="80" class="ld"></line><text x="490" y="86" class="s">No data found</text><text x="245" y="436" text-anchor="middle" class="s">Only 18.8% of people aged 15–64 worldwide have used generative AI</text></svg><figcaption>It narrows at every level. Each layer comes from a different survey population, so read the trend; don't multiply the numbers.</figcaption></figure>
+<p>The data and sources for each level:</p>
+<table>
+<thead>
+<tr>
+<th>Level</th>
+<th>Data</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Not started</td>
+<td>Only 18.8% of people aged 15 to 64 worldwide have used generative AI</td>
+<td><a href="https://blogs.microsoft.com/on-the-issues/2026/09/21/the-continued-state-of-global-ai-diffusion-in-2026/">Microsoft, 2026 Q2</a></td>
+</tr>
+<tr>
+<td>1. Ask questions</td>
+<td>Of ChatGPT messages, 49% ask questions and 40% ask it to do something</td>
+<td><a href="https://openai.com/index/how-people-are-using-chatgpt/">OpenAI</a></td>
+</tr>
+<tr>
+<td>2. Ask AI to do it</td>
+<td>53% of US employees have used AI at work, but only 16% use it daily</td>
+<td><a href="https://www.gallup.com/699797/indicator-artificial-intelligence.aspx">Gallup, 2026 Q3</a></td>
+</tr>
+<tr>
+<td>3. Hand off to an agent</td>
+<td>59% of developers have used agents at work</td>
+<td><a href="https://stackoverflow.blog/2026/05/27/agents-on-a-leash-agentic-ai-remains-mostly-monitored-at-work/">Stack Overflow, 2026</a></td>
+</tr>
+<tr>
+<td>4. Multiple agents</td>
+<td>Of developers who use agents, 69% use only a single agent</td>
+<td>Same as above</td>
+</tr>
+<tr>
+<td>5. Agent Lead</td>
+<td>No data found</td>
+<td>Too few people to measure yet</td>
+</tr>
+</tbody>
+</table>
+<aside class="callout callout-warning">
+<p class="callout-title">A note on the data</p>
+<p>These surveys cover different groups: the global population, US employees, and developers. So you can’t multiply them to get “what percent of the world is at level 5.” But the trend is obvious: it narrows at every level, and even engineers, the people closest to AI, mostly use just one agent.</p>
+</aside>
+<h2 id="what-you-let-go-of-at-each-level">What you let go of at each level</h2>
+<p>Look at it another way, and the difference between these five levels isn’t how many AI tools you use. It’s how much you’re <strong>willing to let go</strong>:</p>
+<table>
+<thead>
+<tr>
+<th>Level</th>
+<th>What you keep</th>
+<th>What you hand to AI</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. Ask questions</td>
+<td>All judgment and execution</td>
+<td>Information</td>
+</tr>
+<tr>
+<td>2. Ask AI to do it</td>
+<td>Judgment and breaking down the work</td>
+<td>A single output</td>
+</tr>
+<tr>
+<td>3. Hand off to an agent</td>
+<td>Defining the process</td>
+<td>Running the whole process</td>
+</tr>
+<tr>
+<td>4. Multiple agents</td>
+<td>Designing the division of labor</td>
+<td>Collaboration across the split</td>
+</tr>
+<tr>
+<td>5. Agent Lead</td>
+<td>Goals and acceptance criteria</td>
+<td>Even the division of labor</td>
+</tr>
+</tbody>
+</table>
+<figure class="diagram"><svg viewBox="0 0 730 320" role="img" aria-label="At each level up, the share of doing it yourself shrinks and the share of defining what you want grows"><rect x="180" y="8" width="14" height="14" rx="3" class="do"></rect><text x="200" y="20" class="s">Doing it yourself</text><rect x="360" y="8" width="14" height="14" rx="3" class="df"></rect><text x="380" y="20" class="s">Defining what you want</text><text x="0" y="68" class="t">1  Ask questions</text><rect x="180" y="44" width="459" height="34" rx="6" class="do"></rect><rect x="643" y="44" width="77" height="34" rx="6" class="df"></rect><text x="0" y="122" class="t">2  Ask AI to do it</text><rect x="180" y="98" width="351" height="34" rx="6" class="do"></rect><rect x="535" y="98" width="185" height="34" rx="6" class="df"></rect><text x="0" y="176" class="t">3  Hand off</text><rect x="180" y="152" width="216" height="34" rx="6" class="do"></rect><rect x="400" y="152" width="320" height="34" rx="6" class="df"></rect><text x="0" y="230" class="t">4  Multiple agents</text><rect x="180" y="206" width="135" height="34" rx="6" class="do"></rect><rect x="319" y="206" width="401" height="34" rx="6" class="df"></rect><text x="0" y="284" class="t">5  Agent Lead</text><rect x="180" y="260" width="54" height="34" rx="6" class="do"></rect><rect x="238" y="260" width="482" height="34" rx="6" class="df"></rect></svg><figcaption>At each level up, there's less doing and more defining (illustrative, not measured).</figcaption></figure>
+<p>The table makes it clear: the higher you go, the less you <strong>do</strong> and the more you <strong>define</strong>.</p>
+<p>I think people use AI conservatively not because they can’t use the tools, but because they aren’t comfortable letting go. And that discomfort often comes from not being able to say clearly what “good enough” looks like.</p>
+<h2 id="the-twist-you-might-not-need-that-many-agents">The twist: you might not need that many agents</h2>
+<p>At this point it sounds like higher is better, and everyone should rush to build multi-agent systems. But my real point is the opposite.</p>
+<p>Part of why multi-agent setups became popular is that early models weren’t strong enough. They couldn’t hold long context and drifted off-task over long runs, so people split the work into small pieces and let each agent focus on one thing.</p>
+<p>But models keep getting stronger. A lot of work that used to need three or four agents can now be done start to finish by one. The finer you split, the more you pay in handoffs, just like a team that spends more time on communication as it grows.</p>
+<p>I learned this the hard way. I built an idea agent: designers and PMs drop an idea into Slack, and the agent builds a working prototype. It had a companion, a demo agent, that deployed the prototype to the cloud so anyone could open it from a URL.</p>
+<p>I split them in two at first because I wanted each agent to do one thing, and I wanted the flexibility to add different agents to different Slack channels. The two agents also ran on different machines, so splitting them felt natural.</p>
+<p>After a while, the problems showed up:</p>
+<ul>
+<li><strong>They didn’t share context</strong>: each agent had its own conversation history, so when they worked on related things, neither knew what the other knew. That’s an extra layer of communication cost</li>
+<li><strong>Users didn’t know who would reply</strong>: people talked in the same channel expecting one agent to act, and the other one would often jump in instead. The experience got really bad</li>
+</ul>
+<p>Splitting the work between two agents looked like a clean division of labor. In practice, I had copied the handoff problems of human teams straight into AI.</p>
+<p>Looking back, my reason for splitting them was “different machines,” not “different work.” Today an agent can connect to another machine and run the deploy commands directly. Deployment should be a tool in the idea agent’s hands, not another coworker who talks in the channel. I’m planning to merge them back into one.</p>
+<p>So here’s where I’ve landed:</p>
+<p><strong>What decides how far AI can take you isn’t the number of agents. It’s whether you can define your needs and boundaries clearly.</strong></p>
+<p>Defining things clearly means you can at least state these four things:</p>
+<ul>
+<li><strong>Goal</strong>: what problem it solves, and for whom</li>
+<li><strong>Done criteria</strong>: what counts as finished</li>
+<li><strong>Boundaries</strong>: what it must not touch, and what it doesn’t need to do</li>
+<li><strong>Verification</strong>: how you’ll confirm it did it right</li>
+</ul>
+<p>If you can state those four clearly, today’s AI can do most things. When it can’t, the model usually isn’t the problem. We just weren’t clear enough.</p>
+<h2 id="your-next-step-at-each-level">Your next step at each level</h2>
+<p>If you want to move up a level, start with something small:</p>
+<ul>
+<li><strong>At level 1</strong>: next time you have a question, ask it to produce the thing instead. Say “write this email for me,” not “how should I write this email?”</li>
+<li><strong>At level 2</strong>: pick something you do every week, write down the steps, and try handing the whole thing to AI in one go</li>
+<li><strong>At level 3 and up</strong>: before adding more agents, go back and check whether the goal, done criteria, and boundaries you gave are actually clear</li>
+</ul>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>There are five levels of using AI: chatting, asking it to do things, handing off to an agent, multiple agents splitting work, and Agent Lead</li>
+<li>The data shows fewer people at each level up. Most people are still in the chat box</li>
+<li>At each level up, people do less and define more</li>
+<li>As models get stronger, before chasing more agents, get your needs and boundaries clear first</li>
+</ul>
+<p>After two years away, this post is a fresh start. From here on I’ll share practical lessons on AI and frontend regularly, with a video version of each post (in Chinese for now). If you’re stuck at one of these levels, leave a comment and tell me. It might become the next post.</p></div><ul class="tags article-tags"><li><a href="/en/tags/ai/">#AI</a></li><li><a href="/en/tags/agent/">#Agent</a></li><li><a href="/en/tags/mindset/">#Mindset</a></li></ul><section class="next-read"><h2>Read next</h2><div class="card-grid"><article class="card " data-tags="productivity githubcopilot githubcopilot"><a href="/en/posts/github-copilot-ten-useful-trick/" class="card-link"><header class="card-head"><span class="card-type"><svg class="icon" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2.5h5.5L15 6v11.5H6zM11.5 2.5V6H15M8.5 10h4M8.5 13h4"></path></svg>Article</span><time datetime="2024-12-14T03:43:39.000Z">Dec 14, 2024</time></header><div class="card-body"><h3>10 Useful GitHub Copilot Tricks</h3></div><footer class="card-foot"><span class="topic"><span class="dot" style="background:#6E56CF"></span>GitHubCopilot</span><span class="topic muted">16 min read</span></footer></a></article><article class="card " data-tags="dp factorypattern designpattern"><a href="/en/posts/factory2/" class="card-link"><header class="card-head"><span class="card-type"><svg class="icon" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2.5h5.5L15 6v11.5H6zM11.5 2.5V6H15M8.5 10h4M8.5 13h4"></path></svg>Article</span><time datetime="2021-09-14T13:31:47.000Z">Sep 14, 2021</time></header><div class="card-body"><h3>Explaining Factory Patterns Through Barbecue (Part 2)</h3></div><footer class="card-foot"><span class="topic"><span class="dot" style="background:#FFB000"></span>DesignPattern</span><span class="topic muted">5 min read</span></footer></a></article><article class="card " data-tags="dp factorypattern designpattern"><a href="/en/posts/factory/" class="card-link"><header class="card-head"><span class="card-type"><svg class="icon" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2.5h5.5L15 6v11.5H6zM11.5 2.5V6H15M8.5 10h4M8.5 13h4"></path></svg>Article</span><time datetime="2021-09-08T10:35:04.000Z">Sep 8, 2021</time></header><div class="card-body"><h3>Explaining Factory Patterns Through Barbecue (Part 1)</h3></div><footer class="card-foot"><span class="topic"><span class="dot" style="background:#FFB000"></span>DesignPattern</span><span class="topic muted">19 min read</span></footer></a></article></div></section></article><aside class="toc" aria-label="On this page"><p>On this page</p><ol><li class="d2"><a href="#a-scenario">A scenario</a></li><li class="d2"><a href="#the-five-levels">The five levels</a></li><li class="d3"><a href="#level-1-chat-and-ask-questions">Level 1: Chat and ask questions</a></li><li class="d3"><a href="#level-2-ask-ai-to-do-things">Level 2: Ask AI to do things</a></li><li class="d3"><a href="#level-3-package-your-own-work-for-an-agent">Level 3: Package your own work for an agent</a></li><li class="d3"><a href="#level-4-multiple-agents-splitting-the-work">Level 4: Multiple agents splitting the work</a></li><li class="d3"><a href="#level-5-agent-lead-directing-multiple-agents-at-once">Level 5: Agent Lead, directing multiple agents at once</a></li><li class="d2"><a href="#where-is-everyone">Where is everyone?</a></li><li class="d2"><a href="#what-you-let-go-of-at-each-level">What you let go of at each level</a></li><li class="d2"><a href="#the-twist-you-might-not-need-that-many-agents">The twist: you might not need that many agents</a></li><li class="d2"><a href="#your-next-step-at-each-level">Your next step at each level</a></li><li class="d2"><a href="#summary">Summary</a></li></ol></aside></div><dialog class="lightbox"><img alt=""></dialog><script type="module">var e=document.querySelector(`dialog.lightbox`),t=e.querySelector(`img`);document.querySelectorAll(`.prose img`).forEach(n=>{n.classList.add(`zoomable`),n.loading=`lazy`,n.addEventListener(`click`,()=>{t.src=n.src,t.alt=n.alt,e.showModal()})}),e.addEventListener(`click`,()=>e.close()),document.querySelectorAll(`.prose pre`).forEach(e=>{let t=document.createElement(`div`);t.className=`code-wrap`,e.replaceWith(t),t.appendChild(e);let n=document.createElement(`div`);n.className=`code-bar`,n.innerHTML=`<span>${e.dataset.language&&e.dataset.language!==`plaintext`?e.dataset.language:``}</span><button type="button">複製</button>`,t.prepend(n);let r=n.querySelector(`button`);r.addEventListener(`click`,async()=>{await navigator.clipboard.writeText(e.innerText),r.textContent=`已複製`,setTimeout(()=>r.textContent=`複製`,1500)})});var n=new Map([...document.querySelectorAll(`.toc a`)].map(e=>[decodeURIComponent(e.hash.slice(1)),e])),r=new IntersectionObserver(e=>{for(let t of e)t.isIntersecting&&(n.forEach(e=>e.removeAttribute(`aria-current`)),n.get(t.target.id)?.setAttribute(`aria-current`,`true`))},{rootMargin:`0px 0px -70% 0px`});document.querySelectorAll(`.prose h2[id], .prose h3[id]`).forEach(e=>r.observe(e));</script></main><footer class="site-footer"><div class="wrap"><span>© 2026 Arthur（馮冠中）</span><span class="footer-links"><a href="https://github.com/kuanchungfeng">GitHub</a><a href="https://www.linkedin.com/in/冠中-馮-867299167">LinkedIn</a><a href="https://www.youtube.com/@kuanchungfeng">YouTube</a><a href="/en/index.xml">RSS</a></span></div></footer><script type="module" src="/_astro/Base.astro_astro_type_script_index_0_lang.D2GNu6Kx.js"></script></body></html>
