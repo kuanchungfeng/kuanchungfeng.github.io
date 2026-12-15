@@ -1,0 +1,141 @@
+<!DOCTYPE html><html data-theme="dark" lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Claude、Claude Code、Claude Duet 差在哪？ | Arthur&#39;s Blog</title><meta name="description" content="Claude Duet 結束搶先體驗後，我把三個放在一起用了一輪。差別不在誰比較聰明，而在誰先開口。"><meta name="content-id" content="claude-vs-claude-code-vs-duet"><link rel="canonical" href="https://kuanchungfeng.github.io/posts/claude-vs-claude-code-vs-duet/"><meta property="og:title" content="Claude、Claude Code、Claude Duet 差在哪？"><meta property="og:description" content="Claude Duet 結束搶先體驗後，我把三個放在一起用了一輪。差別不在誰比較聰明，而在誰先開口。"><meta property="og:type" content="article"><meta property="og:url" content="https://kuanchungfeng.github.io/posts/claude-vs-claude-code-vs-duet/"><meta property="og:image" content="https://kuanchungfeng.github.io/images/claude-vs-claude-code-vs-duet/cover.png"><link rel="alternate" type="application/rss+xml" title="Arthur's Blog" href="/index.xml"><link rel="icon" href="/favicon.ico"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@500;600;700;900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet"><script>
+      let th = 'dark'; try { th = localStorage.getItem('theme') || 'dark'; } catch {} document.documentElement.dataset.theme = th;
+    </script><script async src="https://www.googletagmanager.com/gtag/js?id=G-CDQRYXCZBS"></script><script>(function(){const id = "G-CDQRYXCZBS";
+
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          window.gtag = gtag;
+          gtag('js', new Date());
+          gtag('config', id);
+        })();</script><link rel="stylesheet" href="/_astro/Base.C_mSvQ_W.css"></head><body><a class="skip" href="#main">跳到主要內容</a><header class="site-header"><div class="wrap"><a class="brand" href="/">Arthur's Blog</a><nav class="nav" aria-label="主選單"><a href="/posts/" aria-current="page">文章</a><a href="/about/">關於我</a><a href="/project/">作品</a><a href="/products/">資源</a><a href="/consulting/">合作</a><a class="nav-support" href="/support/">☕ 請我喝咖啡</a><a href="/en/posts/claude-vs-claude-code-vs-duet/" lang="en">EN</a><button class="theme-toggle" type="button" aria-label="切換深色模式"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 3a9 9 0 1 0 9 9c0-.5 0-.9-.1-1.4A5.5 5.5 0 0 1 13.4 3.1C12.9 3 12.5 3 12 3Z"></path></svg></button></nav></div></header><main id="main"><div class="progress" aria-hidden="true"></div><header class="article-hero"><div class="wrap article-hero-inner"><a class="kicker" href="/tags/ai/"><span class="dot" style="background:#2F5BEA"></span>AI</a><h1>Claude、Claude Code、Claude Duet 差在哪？</h1><p class="dek">Claude Duet 結束搶先體驗後，我把三個放在一起用了一輪。差別不在誰比較聰明，而在誰先開口。</p><p class="byline">文／Arthur<span><time datetime="2026-12-15T00:00:00.000Z">2026 年 12 月 15 日</time></span><span>11 分鐘閱讀</span></p></div></header><div class="wrap article-layout"><article data-article><div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/_URwWRZlKvo" title="Claude、Claude Code、Claude Duet 差在哪？" allow="accelerometer; encrypted-media; picture-in-picture; fullscreen" loading="lazy"></iframe></div><div class="prose"><p><img src="/images/claude-vs-claude-code-vs-duet/01-cover-1600x900.png" alt="封面：Claude、Claude Code、Claude Duet 差在哪？差別在誰先開口"></p>
+<h2 id="開場一個要你叫一個會自己來找你">開場：一個要你叫，一個會自己來找你</h2>
+<p>12 月 11 日（台灣時間），Anthropic 讓 Claude Duet 結束搶先體驗，付費用戶不用再排候補就能用。看到消息的當下，我第一個念頭是：我每天都在用 Claude，寫程式也有 Claude Code，那 Duet 到底多了什麼？</p>
+<p>帶著這個好奇，我把三個放在一起實際用了一輪。</p>
+<p>研究完，我的結論出乎意料地簡單：差別不在誰比較聰明，而在「誰先開口」。</p>
+<p><img src="/images/claude-vs-claude-code-vs-duet/02-who-speaks-first.png" alt="誰先開口：Claude 和 Claude Code 是你先開口，Claude Duet 是它先開口"></p>
+<p>一般的 Claude，是你叫它，它才動。Claude Duet 比較像一個自動自發的員工，會定期跟你回報進度、主動提方案。Claude Code 則在中間：你交代任務，它就跑進你的專案裡，自己動手把事情做完。</p>
+<p>這篇就是我研究後的心得：三個各自擅長什麼，最後告訴你什麼情況該用哪一個。</p>
+<h2 id="claude你問它答的顧問">Claude：你問它答的顧問</h2>
+<p>一般的 Claude，就是大家最熟悉的那個聊天視窗。你丟問題，它給答案；你貼一段文字，它幫你改寫；你描述一個架構，它幫你分析利弊。</p>
+<p>它很像一個隨問隨答的顧問。知識廣、反應快，但有一個前提：<strong>你得先開口</strong>。你不問，它就安靜地待在那裡。對話結束，它也就停下來，不會自己去追後續。</p>
+<p>現在的 Claude 有記憶和專案功能，不用每次都從頭交代背景，這點已經進步很多。但主動權還是在你手上：什麼時候問、問什麼、問完要不要接著做，都是你決定。</p>
+<p>適合的情境很明確：想快速釐清一個觀念、整理一份資料、潤飾一段文案，問完就結束的事情。</p>
+<p>我自己最常拿 Claude 做兩件事：一是產品要釋出前，把介紹文件翻譯好；二是在 Slack 寫公告，通知大家某件事。</p>
+<p>這些事都跟程式專案沒有直接關係。沒有專案，就沒有程式碼讓 Claude Code 進去動手，這時候直接打開 Claude 的聊天視窗最快。</p>
+<h2 id="claude-code聽指令會動手的工程師">Claude Code：聽指令、會動手的工程師</h2>
+<p>Claude Code 是 Anthropic 給開發者的工具，官方的說法是「會讀你的程式碼庫、改檔案、跑指令，並整合你的開發工具」。它可以在終端機、VS Code、JetBrains、桌面 app 和網頁上用。</p>
+<p>跟一般 Claude 最大的差別是：<strong>它不只回答，而是直接動手</strong>。你說「幫我修這個 bug」，它會自己去找相關檔案、追出原因、改程式、跑測試，還能幫你 commit、開 PR。</p>
+<p>我自己用它做了一套修前端 bug 的自動化流程。大概是這樣：</p>
+<ol>
+<li>從 ClickUp 讀進 bug 單。</li>
+<li>用 Playwright 打開頁面，重現問題。</li>
+<li>找出原因、修改程式碼。</li>
+<li>用 git worktree 開獨立的工作目錄，讓好幾個 bug 可以平行修，每個 worktree 有自己的 dev server port，互不干擾。</li>
+</ol>
+<p><img src="/images/claude-vs-claude-code-vs-duet/04-claude-code-fix-bug-workflow.png" alt="用 Claude Code 修前端 bug 的四個步驟：ClickUp、Playwright、修程式、git worktree"></p>
+<p>以前一張 bug 單從看單、重現到修好，要花我不少時間切換工具。現在我交代下去，它就會自己跑完一輪，我只要看結果、做最後判斷。</p>
+<p>我最多一次讓它同時修 5 張 bug，其實還能更多，只是我習慣來一張修一張。我把找 bug 這段交給它，修一張的時間少了一半以上，順的時候能省到八成。</p>
+<p>不過要注意，Claude Code 還是「你交代，它才做」。它是很能幹的工程師，但任務是你派的。它也可以設定排程定期跑，但要跑什麼、多久跑一次，還是由你設定好規則。它不會自己跑來問你：「這週的部落格還沒發，要不要我先幫你擬一版？」</p>
+<h2 id="claude-duet自動自發的助理">Claude Duet：自動自發的助理</h2>
+<p>Claude Duet 是 Anthropic 推出的 app，官方介紹它是一個「主動型」的 Claude：它會幫你找出需要注意的事、完成你交代的任務、在背景工作，並且在替你行動之前先問你。</p>
+<p>想體驗的人先注意：<strong>Duet 目前只有付費方案能用</strong>，包含 Pro、Max、Ultra 和 Team，免費版用不到。它跟 Claude 其他功能共用同一份用量額度，不用額外付費。</p>
+<p>現在還有一個活動：到 2027 年 1 月 8 日（美國太平洋時間）前，符合資格的 Pro、Max、Ultra 和 Team 帳號，每週有 500 美元的 Duet 專用免費額度，打開 Duet 就自動生效，Enterprise 方案不適用，細節看<a href="https://support.claude.com/en/articles/18709048">官方條款</a>。</p>
+<p>這是三個裡面我覺得最像「員工」的一個。具體來說有幾個特色：</p>
+<ul>
+<li><strong>早晨簡報：</strong> 每天早上，它會從你連接的 app 裡整理出最重要的幾件事，傳一則簡短的摘要給你。</li>
+<li><strong>白天的回報：</strong> 它每隔幾個小時會看一下你連接的帳號，有需要你處理的事才來找你，沒事就不吵你。要聽到哪些事、多久一次，可以自己設定。</li>
+<li><strong>任務頁：</strong> 你可以把事情交給它，從約會議到做報表、做原型都可以，每件事的進度都看得到。</li>
+<li><strong>背景工作：</strong> 它在自己的雲端環境跑，有自己的瀏覽器，所以你的電腦或手機不用一直開著。事情做完或需要你看的時候，它會通知你。</li>
+<li><strong>連接你的工具：</strong> Gmail、Slack、行事曆這類常用工具都可以接上。</li>
+</ul>
+<p>這裡有個我自己踩過的小建議：<strong>先告訴它你最主要的目標，再連 app。</strong> 如果你什麼都沒說就把一堆 app 連上，它只能從這些資料去猜你想做什麼。猜出來的任務建議不一定不好，但常常不是你最有興趣的事。</p>
+<p>比較好的順序是：先跟 Duet 說清楚你現在最想推進的是什麼，再連那件事需要的 app。例如你最在意的是接案，就先讓它知道這個目標，然後連信箱和行事曆，它給的建議就會繞著接案打轉。</p>
+<p>我自己就是這樣走過來的。一開始我沒講目標，只把 Gmail 連給它。它就自己去看信箱，準備了一些任務建議，但都不是我覺得重要的事。</p>
+<p>後來我跟它說，我想完成部落格的留言系統。它馬上開始幫我找適合我部落格的留言工具；我一陣子沒處理，它還會主動提醒我繼續。同一個 Duet，差別只在我有沒有先把目標說清楚。</p>
+<p><img src="/images/claude-vs-claude-code-vs-duet/05-duet-goal-first.png" alt="先講目標再連 app：沒講目標時的建議和說了目標之後的差別"></p>
+<p>重點不在它會做什麼，而在<strong>它會先開口</strong>。你不用記得去問它，它會在對的時間來找你，帶著它整理好的東西和一個建議的下一步。</p>
+<p>就像一個好的助理，不會每件小事都來問你，但重要的事一定會先跟你確認。</p>
+<h2 id="三個放在一起看">三個放在一起看</h2>
+<p>一張表看懂差別：最關鍵的是第一欄，誰先開始。</p>
+<p><img src="/images/claude-vs-claude-code-vs-duet/03-comparison-table.png" alt="三方對照表：誰開始做事、它做什麼、多久回報一次、像誰、在哪裡用"></p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Claude</th>
+<th>Claude Code</th>
+<th>Claude Duet</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>誰開始做事</td>
+<td>你問，它才答</td>
+<td>你交代任務，它才做</td>
+<td>它主動發現、主動提案</td>
+</tr>
+<tr>
+<td>它做什麼</td>
+<td>回答、寫作、分析</td>
+<td>在專案裡改程式、跑指令、開 PR</td>
+<td>整理你各個 app 的動態、在背景把任務做完</td>
+</tr>
+<tr>
+<td>多久回報一次</td>
+<td>只在你問的當下</td>
+<td>任務做完或需要你確認時</td>
+<td>每天早上簡報，白天有事才回報</td>
+</tr>
+<tr>
+<td>像誰</td>
+<td>隨問隨答的顧問</td>
+<td>聽指令的工程師</td>
+<td>自動自發的助理</td>
+</tr>
+<tr>
+<td>在哪裡用</td>
+<td>網頁、桌面、手機 app</td>
+<td>終端機、IDE、桌面 app、網頁</td>
+<td>手機 app 和網頁</td>
+</tr>
+</tbody>
+</table>
+<p>如果你是用影片看這篇，可以在這裡暫停一下，這張表就是整篇的重點。</p>
+<h2 id="我自己的使用實例">我自己的使用實例</h2>
+<p>說實話，讓我感受最深的，是幾個很小的瞬間。</p>
+<p><strong>早上被提醒上傳影片。</strong> 我在經營部落格和 YouTube，有一天早上打開 Duet，簡報裡就提醒我第二支影片還沒上傳。我沒有問它，是它自己記得、自己來說。</p>
+<p>那天的簡報只講一件重點：第二支影片做好了，這週主要就是讓它上線，其他可以慢慢來。它還看出文章要等影片的嵌入碼才能上線，建議我先用不公開的方式上傳，再把嵌入碼貼回 Claude Code。</p>
+<p>這則簡報剛好看得出兩個工具怎麼分工：Duet 提醒我該做什麼、先做哪一步，Claude Code 負責把影片嵌進網站。</p>
+<p><img src="/images/claude-vs-claude-code-vs-duet/morning-brief.png" alt="Claude Duet 早晨簡報：提醒把第二支影片上傳到新頻道"></p>
+<p><strong>任務頁自己多出待辦。</strong> 我只是在聊天裡提到一件事，過一下任務頁就出現對應的待辦，還標好它做到哪、下一步是什麼。我不用自己開清單。</p>
+<p>有時候連我沒提的事，它也會自己放上來。像是有一次，它在任務頁建議我準備部落格的電子報，讓我能更有效率地把新文章分享給大家。點子是它先想到的，要不要做，由我決定。</p>
+<p><strong>這篇文章本身。</strong> 這篇文章的起點，是我跟 Duet 隨口說「想寫一篇 Duet 和一般 Claude 的差別」。它先排了一版大綱給我看，我說「再加一個 Claude Code 比較」，它就改成三方比較。等我說「照這版寫」，它才開始寫初稿。</p>
+<p>你可以看到，整個過程它都在推進，但每個方向都是我拍板的。</p>
+<h2 id="界線它會提案但點頭的是你">界線：它會提案，但點頭的是你</h2>
+<p>聽到「會主動做事的 AI」，很多人第一個反應是：那它會不會亂寄信、亂花錢？</p>
+<p>這是我覺得 Duet 設計得最好的地方。依照官方的說法，它會自己讀資料、自己擬稿，但寄信、購買這類重要的動作，會先問過你。</p>
+<p>有些事就算你同意它也不做，例如買賣股票、在你的帳戶之間轉錢。你也隨時可以斷開任何一個連接的 app。</p>
+<p>我自己的感受是，這就是「好員工」和「會闖禍的員工」的差別。好員工會把信擬好、把選項列好，最後拿來讓你確認。你只需要做決定，不需要做所有的事。</p>
+<p><img src="/images/claude-vs-claude-code-vs-duet/06-duet-boundaries.png" alt="界線：它自己做、先問過你、你同意也不做"></p>
+<h3 id="另一個界線它接不了你電腦裡的程式專案">另一個界線：它接不了你電腦裡的程式專案</h3>
+<p>還有一個界線，是我自己用了才發現的：Duet 沒辦法接手你電腦裡的程式專案。</p>
+<p>依照官方的 Mac 版說明，Duet 的 Mac app 可以在設定裡加入本機資料夾，但只能搜尋和讀取，不能改裡面的檔案，而且原始碼資料夾根本加不進去。說明裡也沒提到它能跑程式。</p>
+<p>所以如果你原本在 Claude Code 裡做到一半的專案，想換到 Duet 繼續做，是接不下去的。我後來的做法，就是讓兩個各做各的：Duet 負責提醒我這個專案還有哪些事沒做、下一步是什麼，真的要改程式，還是回到 Claude Code。</p>
+<h2 id="你該用哪一個">你該用哪一個？</h2>
+<p>這三個不是互相取代，而是分工。我自己是三個一起用：</p>
+<ul>
+<li><strong>想問問題、釐清想法：</strong> 用 Claude。開了就問，問完就關。</li>
+<li><strong>有明確的開發任務：</strong> 用 Claude Code。特別是重複性高的工作，像修 bug、補測試，值得花時間把流程自動化。</li>
+<li><strong>事情太多、老是追不完：</strong> 用 Claude Duet。尤其是同時在經營很多條線的人，例如接案、寫部落格、拍影片。</li>
+</ul>
+<p><img src="/images/claude-vs-claude-code-vs-duet/07-which-to-use.png" alt="你該用哪一個：問問題用 Claude，開發任務用 Claude Code，事情太多用 Claude Duet"></p>
+<p>依官方說明，Claude Duet 現在 Pro、Max、Ultra 和 Team 方案都能用，不用排候補，有 iOS、Android 和網頁版，部分地區還沒開放。</p>
+<p>如果你的團隊也在想：「AI 工具這麼多，到底該怎麼導入才不會只是多一個聊天視窗？」這正好是我在做的事。</p>
+<h2 id="資料來源">資料來源</h2>
+<ul>
+<li><a href="https://claude.com/blog/claude-duet">Introducing Claude Duet（Anthropic 官方部落格）</a></li>
+<li><a href="https://code.claude.com/docs/en/overview">Claude Code overview（官方文件）</a></li>
+<li><a href="https://9to5mac.com/2026/12/10/claude-duet-drops-waitlist-expands-to-more-than-150-countries">Claude Duet drops waitlist, expands to more than 150 countries（9to5Mac，2026/12/10 美國時間）</a></li>
+<li><a href="https://support.claude.com/en/articles/18942477-install-and-use-claude-duet-for-mac">Install and use Claude Duet for Mac（Claude 說明中心）</a></li>
+<li><a href="https://support.claude.com/en/articles/18709048">Claude Duet promotional credit (December offer)（Claude 說明中心）</a></li>
+</ul></div><ul class="tags article-tags"><li><a href="/tags/ai/">#AI</a></li><li><a href="/tags/claude/">#Claude</a></li><li><a href="/tags/agent/">#Agent</a></li></ul><section class="cta-end" data-track-view data-track-cta="post-end"><div><h2>這篇有幫到你嗎？</h2><p>如果它幫你省下了一點時間，可以請我喝杯咖啡，讓下一篇早點出來。</p><a class="btn" href="/support/" data-track="support_click" data-track-cta="post-end">☕ 請我喝咖啡</a></div><div><h2>下一篇出來時通知你</h2><form class="subscribe" action="https://buttondown.com/api/emails/embed-subscribe/arthurfeng" method="post" target="_blank" data-subscribe data-event="newsletter_signup" data-cta="post-end"><label class="skip" for="email-post-end">Email</label><input id="email-post-end" type="email" name="email" required placeholder="you@example.com" autocomplete="email"><button class="btn" type="submit">訂閱電子報</button></form><p class="form-note" aria-live="polite">新文章與影片出來時寄給你，隨時可以退訂。</p><script type="module" src="/_astro/Subscribe.astro_astro_type_script_index_0_lang.DaowgABM.js"></script></div></section><section class="comments" id="comments" data-comments data-api="https://arthur-comments.ccp-comments.workers.dev" data-sitekey="0x4AAAAAAGsAHqqakoCdShXj" data-post="claude-vs-claude-code-vs-duet" data-lang="zh-tw" data-i18n="{&quot;title&quot;:&quot;留言&quot;,&quot;note&quot;:&quot;有想法、問題，或不同意的地方，都歡迎留言。留言會在我看過之後公開。&quot;,&quot;empty&quot;:&quot;還沒有留言，來當第一個吧。&quot;,&quot;name&quot;:&quot;名字&quot;,&quot;namePh&quot;:&quot;怎麼稱呼你&quot;,&quot;body&quot;:&quot;留言&quot;,&quot;bodyPh&quot;:&quot;想說什麼都可以&quot;,&quot;submit&quot;:&quot;送出留言&quot;,&quot;sending&quot;:&quot;送出中…&quot;,&quot;ok&quot;:&quot;收到了！留言會在我看過之後公開。&quot;,&quot;reply&quot;:&quot;回覆&quot;,&quot;replyingTo&quot;:&quot;回覆 {name}&quot;,&quot;cancel&quot;:&quot;取消&quot;,&quot;author&quot;:&quot;作者&quot;,&quot;needCheck&quot;:&quot;請等下方的驗證完成再送出。&quot;,&quot;tooMany&quot;:&quot;留言太頻繁了，請過幾分鐘再試。&quot;,&quot;invalid&quot;:&quot;名字和留言都要填，留言最多 2,000 字。&quot;,&quot;failed&quot;:&quot;送出失敗，請稍後再試。&quot;,&quot;loadFailed&quot;:&quot;留言暫時載入不了，請稍後再試。&quot;}"><h2>留言<span class="comment-count" data-count></span></h2><p class="comments-note">有想法、問題，或不同意的地方，都歡迎留言。留言會在我看過之後公開。</p><ol class="comment-list" data-list></ol><p class="comments-empty" data-empty hidden>還沒有留言，來當第一個吧。</p><form class="comment-form" data-form novalidate><div class="comment-replying" data-replying hidden><span data-replying-text></span><button type="button" class="link-btn" data-cancel>取消</button></div><label><span>名字</span><input name="name" maxlength="40" required autocomplete="nickname" placeholder="怎麼稱呼你"></label><label><span>留言</span><textarea name="body" maxlength="2000" required rows="4" placeholder="想說什麼都可以"></textarea></label><input class="comment-hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true"><div class="comment-check" data-turnstile></div><div class="comment-submit"><button class="btn" data-submit>送出留言</button><p class="comment-status" data-status role="status" aria-live="polite"></p></div></form></section><script type="module" src="/_astro/Comments.astro_astro_type_script_index_0_lang.B0SMrioY.js"></script><section class="next-read"><h2>接著讀</h2><div class="card-grid"><article class="card " data-tags="ai agent 心法 ai"><a href="/posts/more-ambitious-with-ai/" class="card-link"><header class="card-head"><span class="card-type"><svg class="icon" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5.5h10v9H3zM13 9l4-2.5v7L13 11"></path></svg>文章＋影片</span><time datetime="2026-12-13T00:00:00.000Z">2026 年 12 月 13 日</time></header><div class="card-body"><h3>用 AI 要更有野心，到底要怎麼做？四個方向和我的實際案例</h3></div><footer class="card-foot"><span class="topic"><span class="dot" style="background:#2F5BEA"></span>AI</span><span class="topic muted">8 分鐘閱讀</span></footer></a></article><article class="card " data-tags="ai agent 心法 ai"><a href="/posts/ai-ambition-levels/" class="card-link"><header class="card-head"><span class="card-type"><svg class="icon" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5.5h10v9H3zM13 9l4-2.5v7L13 11"></path></svg>文章＋影片</span><time datetime="2026-12-08T00:00:00.000Z">2026 年 12 月 8 日</time></header><div class="card-body"><h3>用 AI 的五種野心：多數人還停在聊天框</h3></div><footer class="card-foot"><span class="topic"><span class="dot" style="background:#2F5BEA"></span>AI</span><span class="topic muted">7 分鐘閱讀</span></footer></a></article><article class="card " data-tags="productivity githubcopilot githubcopilot"><a href="/posts/github-copilot-ten-useful-trick/" class="card-link"><header class="card-head"><span class="card-type"><svg class="icon" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2.5h5.5L15 6v11.5H6zM11.5 2.5V6H15M8.5 10h4M8.5 13h4"></path></svg>文章</span><time datetime="2024-12-14T03:43:39.000Z">2024 年 12 月 14 日</time></header><div class="card-body"><h3>10個實用的Github Copilot用法</h3></div><footer class="card-foot"><span class="topic"><span class="dot" style="background:#6E56CF"></span>GithubCopilot</span><span class="topic muted">14 分鐘閱讀</span></footer></a></article></div></section></article><aside class="toc" aria-label="本篇目錄"><p>本篇目錄</p><ol><li class="d2"><a href="#開場一個要你叫一個會自己來找你">開場：一個要你叫，一個會自己來找你</a></li><li class="d2"><a href="#claude你問它答的顧問">Claude：你問它答的顧問</a></li><li class="d2"><a href="#claude-code聽指令會動手的工程師">Claude Code：聽指令、會動手的工程師</a></li><li class="d2"><a href="#claude-duet自動自發的助理">Claude Duet：自動自發的助理</a></li><li class="d2"><a href="#三個放在一起看">三個放在一起看</a></li><li class="d2"><a href="#我自己的使用實例">我自己的使用實例</a></li><li class="d2"><a href="#界線它會提案但點頭的是你">界線：它會提案，但點頭的是你</a></li><li class="d3"><a href="#另一個界線它接不了你電腦裡的程式專案">另一個界線：它接不了你電腦裡的程式專案</a></li><li class="d2"><a href="#你該用哪一個">你該用哪一個？</a></li><li class="d2"><a href="#資料來源">資料來源</a></li></ol></aside></div><dialog class="lightbox"><img alt=""></dialog><script type="module">var e=document.querySelector(`dialog.lightbox`),t=e.querySelector(`img`);document.querySelectorAll(`.prose img`).forEach(n=>{n.classList.add(`zoomable`),n.loading=`lazy`,n.addEventListener(`click`,()=>{t.src=n.src,t.alt=n.alt,e.showModal()})}),e.addEventListener(`click`,()=>e.close()),document.querySelectorAll(`.prose pre`).forEach(e=>{let t=document.createElement(`div`);t.className=`code-wrap`,e.replaceWith(t),t.appendChild(e);let n=document.createElement(`div`);n.className=`code-bar`,n.innerHTML=`<span>${e.dataset.language&&e.dataset.language!==`plaintext`?e.dataset.language:``}</span><button type="button">複製</button>`,t.prepend(n);let r=n.querySelector(`button`);r.addEventListener(`click`,async()=>{await navigator.clipboard.writeText(e.innerText),r.textContent=`已複製`,setTimeout(()=>r.textContent=`複製`,1500)})});var n=new Map([...document.querySelectorAll(`.toc a`)].map(e=>[decodeURIComponent(e.hash.slice(1)),e])),r=new IntersectionObserver(e=>{for(let t of e)t.isIntersecting&&(n.forEach(e=>e.removeAttribute(`aria-current`)),n.get(t.target.id)?.setAttribute(`aria-current`,`true`))},{rootMargin:`0px 0px -70% 0px`});document.querySelectorAll(`.prose h2[id], .prose h3[id]`).forEach(e=>r.observe(e));</script></main><footer class="site-footer"><div class="wrap"><span>© 2026 Arthur（馮冠中）</span><span class="footer-links"><a href="https://github.com/kuanchungfeng">GitHub</a><a href="https://www.linkedin.com/in/冠中-馮-867299167">LinkedIn</a><a href="https://www.youtube.com/@iArthurFeng">YouTube</a><a href="/index.xml">RSS</a><a href="/privacy/">隱私權</a></span></div></footer><script type="module" src="/_astro/Base.astro_astro_type_script_index_0_lang.D2GNu6Kx.js"></script></body></html>

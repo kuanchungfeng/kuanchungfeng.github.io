@@ -1,0 +1,141 @@
+<!DOCTYPE html><html data-theme="dark" lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Claude vs Claude Code vs Claude Duet: What&#39;s the Difference? | Arthur&#39;s Blog</title><meta name="description" content="After Claude Duet left research preview, I used all three side by side. The difference isn't which one is smarter. It's who speaks first."><meta name="content-id" content="claude-vs-claude-code-vs-duet"><link rel="canonical" href="https://kuanchungfeng.github.io/en/posts/claude-vs-claude-code-vs-duet/"><meta property="og:title" content="Claude vs Claude Code vs Claude Duet: What's the Difference?"><meta property="og:description" content="After Claude Duet left research preview, I used all three side by side. The difference isn't which one is smarter. It's who speaks first."><meta property="og:type" content="article"><meta property="og:url" content="https://kuanchungfeng.github.io/en/posts/claude-vs-claude-code-vs-duet/"><meta property="og:image" content="https://kuanchungfeng.github.io/images/claude-vs-claude-code-vs-duet/cover-en.png"><link rel="alternate" type="application/rss+xml" title="Arthur's Blog" href="/en/index.xml"><link rel="icon" href="/favicon.ico"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@500;600;700;900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet"><script>
+      let th = 'dark'; try { th = localStorage.getItem('theme') || 'dark'; } catch {} document.documentElement.dataset.theme = th;
+    </script><script async src="https://www.googletagmanager.com/gtag/js?id=G-CDQRYXCZBS"></script><script>(function(){const id = "G-CDQRYXCZBS";
+
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          window.gtag = gtag;
+          gtag('js', new Date());
+          gtag('config', id);
+        })();</script><link rel="stylesheet" href="/_astro/Base.C_mSvQ_W.css"></head><body><a class="skip" href="#main">Skip to content</a><header class="site-header"><div class="wrap"><a class="brand" href="/en/">Arthur's Blog</a><nav class="nav" aria-label="Main"><a href="/en/posts/" aria-current="page">Posts</a><a href="/en/about/">About</a><a href="/en/project/">Projects</a><a href="/en/consulting/">Work with me</a><a href="/posts/claude-vs-claude-code-vs-duet/" lang="zh-Hant">中文</a><button class="theme-toggle" type="button" aria-label="Toggle dark mode"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 3a9 9 0 1 0 9 9c0-.5 0-.9-.1-1.4A5.5 5.5 0 0 1 13.4 3.1C12.9 3 12.5 3 12 3Z"></path></svg></button></nav></div></header><main id="main"><div class="progress" aria-hidden="true"></div><header class="article-hero"><div class="wrap article-hero-inner"><a class="kicker" href="/en/tags/ai/"><span class="dot" style="background:#2F5BEA"></span>AI</a><h1>Claude vs Claude Code vs Claude Duet: What&#39;s the Difference?</h1><p class="dek">After Claude Duet left research preview, I used all three side by side. The difference isn&#39;t which one is smarter. It&#39;s who speaks first.</p><p class="byline">By Arthur<span><time datetime="2026-12-15T00:00:00.000Z">Dec 15, 2026</time></span><span>13 min read</span></p></div></header><div class="wrap article-layout"><article data-article><div class="prose"><p><img src="/images/claude-vs-claude-code-vs-duet/en/01-cover-1600x900.png" alt="Claude vs Claude Code vs Claude Duet: the difference is who speaks first"></p>
+<h2 id="intro-one-waits-for-you-one-comes-to-you">Intro: one waits for you, one comes to you</h2>
+<p>On December 11 (Taiwan time), Anthropic took Claude Duet out of research preview. Anyone on a paid plan can now use it without a waitlist. My first thought when I saw the news: I already use Claude every day, and I have Claude Code for programming. So what does Duet actually add?</p>
+<p>Out of curiosity, I spent some time using all three side by side.</p>
+<p>My conclusion turned out to be surprisingly simple: the difference isn’t which one is smarter. It’s <strong>who speaks first</strong>.</p>
+<p><img src="/images/claude-vs-claude-code-vs-duet/en/02-who-speaks-first.png" alt="Who speaks first: with Claude and Claude Code you start, with Claude Duet it starts"></p>
+<p>Regular Claude moves only when you call on it. Claude Duet is more like a self-motivated employee who reports progress and proposes plans on its own. Claude Code sits in between: you hand it a task, and it goes into your project and gets the work done itself.</p>
+<p>This post is what I learned: what each one is good at, and when to use which.</p>
+<h2 id="claude-the-advisor-who-answers-when-asked">Claude: the advisor who answers when asked</h2>
+<p>Regular Claude is the chat window most people already know. You ask a question, it answers. You paste some text, it rewrites it. You describe an architecture, it weighs the pros and cons.</p>
+<p>It’s like an advisor who’s always on call. Broad knowledge, quick answers, but with one condition: <strong>you have to speak first</strong>. If you don’t ask, it just waits. When the conversation ends, it stops, and it won’t follow up on its own.</p>
+<p>Claude now has memory and projects, so you don’t have to re-explain your background every time. That’s a big step forward. But you’re still the one driving: when to ask, what to ask, and whether to keep going are all up to you.</p>
+<p>It fits a clear kind of job: quickly understanding a concept, organizing some material, polishing a piece of writing. Things that are done once you’ve asked.</p>
+<p>I mostly use Claude for two things: translating product introduction documents before a release, and writing Slack announcements to let everyone know about something.</p>
+<p>Neither of those is tied to a code project. No project means no codebase for Claude Code to work in, so opening Claude’s chat window is the fastest way.</p>
+<h2 id="claude-code-the-engineer-who-takes-instructions-and-does-the-work">Claude Code: the engineer who takes instructions and does the work</h2>
+<p>Claude Code is Anthropic’s tool for developers. In Anthropic’s words, it “reads your codebase, edits files, runs commands, and integrates with your development tools.” You can use it in the terminal, VS Code, JetBrains, the desktop app and on the web.</p>
+<p>The biggest difference from regular Claude: <strong>it doesn’t just answer, it does the work</strong>. Say “fix this bug,” and it finds the relevant files, traces the cause, changes the code, runs the tests, and can even commit and open a PR for you.</p>
+<p>I built an automated workflow with it for fixing frontend bugs. Roughly:</p>
+<ol>
+<li>Read the bug ticket from ClickUp.</li>
+<li>Open the page with Playwright and reproduce the problem.</li>
+<li>Find the cause and fix the code.</li>
+<li>Use git worktree to create separate working directories so several bugs can be fixed in parallel, each worktree with its own dev server port so they don’t interfere.</li>
+</ol>
+<p><img src="/images/claude-vs-claude-code-vs-duet/en/04-claude-code-fix-bug-workflow.png" alt="Fixing frontend bugs with Claude Code in four steps: ClickUp, Playwright, fix the code, git worktree"></p>
+<p>A bug ticket used to cost me a lot of time switching between tools, from reading the ticket to reproducing it to fixing it. Now I hand it off, Claude Code runs the whole loop, and I just review the result and make the final call.</p>
+<p>I’ve had it fix up to 5 bugs at the same time. It could do more, but I’m used to taking them one at a time. With the bug-hunting part handed off, each fix takes less than half the time it used to, and up to 80% less when things go smoothly.</p>
+<p>One thing to note: Claude Code still works on “you assign, it does.” It’s a very capable engineer, but you’re the one assigning the work. You can schedule it to run regularly, but you still set the rules for what runs and how often. It won’t come to you and ask, “You haven’t posted on the blog this week. Want me to draft something?”</p>
+<h2 id="claude-duet-the-self-motivated-assistant">Claude Duet: the self-motivated assistant</h2>
+<p>Claude Duet is an app from Anthropic. Anthropic describes it as a “proactive” Claude: it finds what needs your attention, gets tasks done for you, works in the background, and asks before it acts on your behalf.</p>
+<p>If you want to try it, note this first: <strong>Duet is only available on paid plans</strong> (Pro, Max, Ultra and Team), not the free plan. It shares the same usage limits as the rest of Claude, with no extra cost.</p>
+<p>There’s also a promotion: until January 8, 2027 (Pacific Time), eligible Pro, Max, Ultra and Team accounts get US$500 a week in free credit for Duet. It applies automatically when you open Duet, and Enterprise plans aren’t eligible. See the <a href="https://support.claude.com/en/articles/18709048">official terms</a> for details.</p>
+<p>Of the three, this is the one that feels most like an “employee.” Here’s what it does:</p>
+<ul>
+<li><strong>Morning brief:</strong> every morning, it pulls the most important things from your connected apps and sends you a short summary.</li>
+<li><strong>Check-ins during the day:</strong> every few hours it looks at your connected accounts, and only comes to you when something needs you. You can set what you want to hear about and how often.</li>
+<li><strong>Tasks page:</strong> you can hand it work, from scheduling meetings to building reports or prototypes, and see the progress of each one.</li>
+<li><strong>Background work:</strong> it runs in its own cloud environment with its own browser, so your computer or phone doesn’t need to stay on. It lets you know when something is done or needs your review.</li>
+<li><strong>Connects to your tools:</strong> everyday tools like Gmail, Slack and your calendar.</li>
+</ul>
+<p>A tip I learned the hard way: <strong>tell it your main goal first, then connect your apps.</strong> If you connect a bunch of apps without saying anything, it can only guess what you want from the data. Its suggestions aren’t necessarily bad, but they’re often not the things you care about most.</p>
+<p>The better order: first tell Duet what you most want to move forward right now, then connect the apps that goal needs. For example, if freelance work is your top priority, tell it that first, then connect your email and calendar, and its suggestions will center on freelance work.</p>
+<p>That’s exactly how it went for me. At first I didn’t state a goal and only connected Gmail. It went through my inbox and prepared some task suggestions, but none of them were things I considered important.</p>
+<p>Then I told it I wanted to finish the comment system for my blog. It immediately started finding comment tools that fit my blog, and when I left it alone for a while, it reminded me to keep going. Same Duet; the only difference was whether I’d told it my goal.</p>
+<p><img src="/images/claude-vs-claude-code-vs-duet/en/05-duet-goal-first.png" alt="Goal first, then apps: suggestions before and after stating a goal"></p>
+<p>The point isn’t what it can do. It’s that <strong>it speaks first</strong>. You don’t have to remember to ask. It comes to you at the right time, with what it has prepared and a suggested next step.</p>
+<p>Like a good assistant, it doesn’t ask you about every little thing, but it always checks with you on the important ones.</p>
+<h2 id="all-three-side-by-side">All three side by side</h2>
+<p>One table shows the difference. The key is the first row: who starts.</p>
+<p><img src="/images/claude-vs-claude-code-vs-duet/en/03-comparison-table.png" alt="Comparison table: who starts, what it does, how often it reports, who it&#x27;s like, where you use it"></p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Claude</th>
+<th>Claude Code</th>
+<th>Claude Duet</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Who starts</td>
+<td>You ask, it answers</td>
+<td>You assign, it does</td>
+<td>It spots things and proposes</td>
+</tr>
+<tr>
+<td>What it does</td>
+<td>Answers, writes, analyzes</td>
+<td>Edits code, runs commands, opens PRs in your project</td>
+<td>Tracks your apps, finishes tasks in the background</td>
+</tr>
+<tr>
+<td>How often it reports</td>
+<td>Only when you ask</td>
+<td>When a task is done or needs your OK</td>
+<td>A morning brief, then only when something comes up</td>
+</tr>
+<tr>
+<td>Like a</td>
+<td>On-call advisor</td>
+<td>Engineer who takes instructions</td>
+<td>Self-motivated assistant</td>
+</tr>
+<tr>
+<td>Where you use it</td>
+<td>Web, desktop, mobile app</td>
+<td>Terminal, IDE, desktop app, web</td>
+<td>Mobile app and web</td>
+</tr>
+</tbody>
+</table>
+<p>If you’re watching this as a video, this is a good place to pause. This table is the heart of the whole piece.</p>
+<h2 id="my-own-examples">My own examples</h2>
+<p>Honestly, what struck me most were a few small moments.</p>
+<p><strong>A morning reminder to upload a video.</strong> I run a blog and a YouTube channel. One morning I opened Duet, and the brief reminded me that my second video still wasn’t uploaded. I hadn’t asked. It remembered and brought it up on its own.</p>
+<p>That day’s brief focused on one thing: the second video was ready, so this week was mainly about getting it live, and everything else could wait. It also noticed that the blog post had to wait for the video’s embed code, and suggested I upload the video as unlisted first, then paste the embed code back into Claude Code.</p>
+<p>That brief shows how the two tools split the work: Duet reminds me what to do and which step comes first, and Claude Code embeds the video into the site.</p>
+<p><img src="/images/claude-vs-claude-code-vs-duet/morning-brief.png" alt="Claude Duet morning brief: a reminder to upload the second video to the new channel"></p>
+<p><strong>To-dos that show up on their own.</strong> I’d mention something in chat, and a little later a matching to-do would appear on the tasks page, marked with how far along it is and what’s next. I don’t have to keep a list myself.</p>
+<p>Sometimes it even adds things I never mentioned. Once it suggested on the tasks page that I set up a newsletter for my blog, so I could share new posts with readers more efficiently. The idea was its own; whether to do it was my call.</p>
+<p><strong>This post itself.</strong> This post started when I casually told Duet, “I want to write about the difference between Duet and regular Claude.” It drafted an outline for me to look at. I said, “Add a comparison with Claude Code,” and it turned it into a three-way comparison. Only when I said “write it this way” did it start on the draft.</p>
+<p>You can see it kept pushing the work forward the whole time, but every direction was my call.</p>
+<h2 id="boundaries-it-proposes-you-decide">Boundaries: it proposes, you decide</h2>
+<p>When people hear “an AI that acts on its own,” the first reaction is often: will it send emails or spend money without asking?</p>
+<p>This is what I think Duet gets most right. According to Anthropic, it reads and drafts on its own, but it asks you first before important actions like sending email or making purchases.</p>
+<p>Some things it won’t do even if you agree, like trading stocks or moving money between your accounts. And you can disconnect any connected app at any time.</p>
+<p>To me, this is the difference between a good employee and one who causes trouble. A good employee drafts the email, lays out the options, and brings them to you to confirm. You only make the decisions, not do all the work.</p>
+<p><img src="/images/claude-vs-claude-code-vs-duet/en/06-duet-boundaries.png" alt="Boundaries: what it does itself, what it asks you first, what it won&#x27;t do"></p>
+<h3 id="another-limit-it-cant-pick-up-a-code-project-on-your-computer">Another limit: it can’t pick up a code project on your computer</h3>
+<p>There’s one more limit I only found by using it: Duet can’t take over a code project that lives on your computer.</p>
+<p>According to Anthropic’s guide for the Mac app, you can add local folders in Duet’s settings, but it can only search and read them, not change the files. Source code folders can’t be added at all. The guide also doesn’t mention running code.</p>
+<p>So if you have a project half done in Claude Code and want to continue it in Duet, it won’t work. What I do now is let each one do its own job: Duet reminds me what’s left on the project and what comes next, and when it’s time to change code, I go back to Claude Code.</p>
+<h2 id="which-one-should-you-use">Which one should you use?</h2>
+<p>These three don’t replace each other. They split the work. I use all three:</p>
+<ul>
+<li><strong>Asking questions, clarifying ideas:</strong> use Claude. Open it, ask, close it.</li>
+<li><strong>A clear development task:</strong> use Claude Code. Especially repetitive work like fixing bugs or adding tests, which is worth automating.</li>
+<li><strong>Too much going on to keep up with:</strong> use Claude Duet. Especially if you’re juggling several things at once, like freelance work, a blog and videos.</li>
+</ul>
+<p><img src="/images/claude-vs-claude-code-vs-duet/en/07-which-to-use.png" alt="Which one to use: Claude for questions, Claude Code for development tasks, Claude Duet when there&#x27;s too much going on"></p>
+<p>According to Anthropic, Claude Duet is now available on Pro, Max, Ultra and Team plans with no waitlist, on iOS, Android and the web. It isn’t available in some regions yet.</p>
+<p>If your team is also wondering, “There are so many AI tools. How do we bring them in so it’s more than just another chat window?”, that’s exactly what I work on.</p>
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://claude.com/blog/claude-duet">Introducing Claude Duet (Anthropic blog)</a></li>
+<li><a href="https://code.claude.com/docs/en/overview">Claude Code overview (official docs)</a></li>
+<li><a href="https://9to5mac.com/2026/12/10/claude-duet-drops-waitlist-expands-to-more-than-150-countries">Claude Duet drops waitlist, expands to more than 150 countries (9to5Mac, Dec 10, 2026 US time)</a></li>
+<li><a href="https://support.claude.com/en/articles/18942477-install-and-use-claude-duet-for-mac">Install and use Claude Duet for Mac (Claude Help Center)</a></li>
+<li><a href="https://support.claude.com/en/articles/18709048">Claude Duet promotional credit (December offer) (Claude Help Center)</a></li>
+</ul></div><ul class="tags article-tags"><li><a href="/en/tags/ai/">#AI</a></li><li><a href="/en/tags/claude/">#Claude</a></li><li><a href="/en/tags/agent/">#Agent</a></li></ul><section class="comments" id="comments" data-comments data-api="https://arthur-comments.ccp-comments.workers.dev" data-sitekey="0x4AAAAAAGsAHqqakoCdShXj" data-post="claude-vs-claude-code-vs-duet" data-lang="en" data-i18n="{&quot;title&quot;:&quot;Comments&quot;,&quot;note&quot;:&quot;Thoughts, questions, or disagreements are all welcome. Comments appear after I review them.&quot;,&quot;empty&quot;:&quot;No comments yet. Be the first.&quot;,&quot;name&quot;:&quot;Name&quot;,&quot;namePh&quot;:&quot;What should I call you?&quot;,&quot;body&quot;:&quot;Comment&quot;,&quot;bodyPh&quot;:&quot;Say anything&quot;,&quot;submit&quot;:&quot;Post comment&quot;,&quot;sending&quot;:&quot;Posting…&quot;,&quot;ok&quot;:&quot;Got it! Your comment will appear after I review it.&quot;,&quot;reply&quot;:&quot;Reply&quot;,&quot;replyingTo&quot;:&quot;Replying to {name}&quot;,&quot;cancel&quot;:&quot;Cancel&quot;,&quot;author&quot;:&quot;Author&quot;,&quot;needCheck&quot;:&quot;Please wait for the check below to finish, then post.&quot;,&quot;tooMany&quot;:&quot;Too many comments in a short time. Please try again in a few minutes.&quot;,&quot;invalid&quot;:&quot;Name and comment are both required. Comments can be up to 2,000 characters.&quot;,&quot;failed&quot;:&quot;Couldn't post your comment. Please try again later.&quot;,&quot;loadFailed&quot;:&quot;Comments couldn't be loaded right now. Please try again later.&quot;}"><h2>Comments<span class="comment-count" data-count></span></h2><p class="comments-note">Thoughts, questions, or disagreements are all welcome. Comments appear after I review them.</p><ol class="comment-list" data-list></ol><p class="comments-empty" data-empty hidden>No comments yet. Be the first.</p><form class="comment-form" data-form novalidate><div class="comment-replying" data-replying hidden><span data-replying-text></span><button type="button" class="link-btn" data-cancel>Cancel</button></div><label><span>Name</span><input name="name" maxlength="40" required autocomplete="nickname" placeholder="What should I call you?"></label><label><span>Comment</span><textarea name="body" maxlength="2000" required rows="4" placeholder="Say anything"></textarea></label><input class="comment-hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true"><div class="comment-check" data-turnstile></div><div class="comment-submit"><button class="btn" data-submit>Post comment</button><p class="comment-status" data-status role="status" aria-live="polite"></p></div></form></section><script type="module" src="/_astro/Comments.astro_astro_type_script_index_0_lang.B0SMrioY.js"></script><section class="next-read"><h2>Read next</h2><div class="card-grid"><article class="card " data-tags="ai agent mindset ai"><a href="/en/posts/ai-ambition-levels/" class="card-link"><header class="card-head"><span class="card-type"><svg class="icon" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2.5h5.5L15 6v11.5H6zM11.5 2.5V6H15M8.5 10h4M8.5 13h4"></path></svg>Article</span><time datetime="2026-12-08T00:00:00.000Z">Dec 8, 2026</time></header><div class="card-body"><h3>Five Levels of AI Ambition: Most People Are Still in the Chat Box</h3></div><footer class="card-foot"><span class="topic"><span class="dot" style="background:#2F5BEA"></span>AI</span><span class="topic muted">9 min read</span></footer></a></article><article class="card " data-tags="productivity githubcopilot githubcopilot"><a href="/en/posts/github-copilot-ten-useful-trick/" class="card-link"><header class="card-head"><span class="card-type"><svg class="icon" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2.5h5.5L15 6v11.5H6zM11.5 2.5V6H15M8.5 10h4M8.5 13h4"></path></svg>Article</span><time datetime="2024-12-14T03:43:39.000Z">Dec 14, 2024</time></header><div class="card-body"><h3>10 Useful GitHub Copilot Tricks</h3></div><footer class="card-foot"><span class="topic"><span class="dot" style="background:#6E56CF"></span>GitHubCopilot</span><span class="topic muted">16 min read</span></footer></a></article><article class="card " data-tags="dp factorypattern designpattern"><a href="/en/posts/factory2/" class="card-link"><header class="card-head"><span class="card-type"><svg class="icon" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2.5h5.5L15 6v11.5H6zM11.5 2.5V6H15M8.5 10h4M8.5 13h4"></path></svg>Article</span><time datetime="2021-09-14T13:31:47.000Z">Sep 14, 2021</time></header><div class="card-body"><h3>Explaining Factory Patterns Through Barbecue (Part 2)</h3></div><footer class="card-foot"><span class="topic"><span class="dot" style="background:#FFB000"></span>DesignPattern</span><span class="topic muted">5 min read</span></footer></a></article></div></section></article><aside class="toc" aria-label="On this page"><p>On this page</p><ol><li class="d2"><a href="#intro-one-waits-for-you-one-comes-to-you">Intro: one waits for you, one comes to you</a></li><li class="d2"><a href="#claude-the-advisor-who-answers-when-asked">Claude: the advisor who answers when asked</a></li><li class="d2"><a href="#claude-code-the-engineer-who-takes-instructions-and-does-the-work">Claude Code: the engineer who takes instructions and does the work</a></li><li class="d2"><a href="#claude-duet-the-self-motivated-assistant">Claude Duet: the self-motivated assistant</a></li><li class="d2"><a href="#all-three-side-by-side">All three side by side</a></li><li class="d2"><a href="#my-own-examples">My own examples</a></li><li class="d2"><a href="#boundaries-it-proposes-you-decide">Boundaries: it proposes, you decide</a></li><li class="d3"><a href="#another-limit-it-cant-pick-up-a-code-project-on-your-computer">Another limit: it can’t pick up a code project on your computer</a></li><li class="d2"><a href="#which-one-should-you-use">Which one should you use?</a></li><li class="d2"><a href="#sources">Sources</a></li></ol></aside></div><dialog class="lightbox"><img alt=""></dialog><script type="module">var e=document.querySelector(`dialog.lightbox`),t=e.querySelector(`img`);document.querySelectorAll(`.prose img`).forEach(n=>{n.classList.add(`zoomable`),n.loading=`lazy`,n.addEventListener(`click`,()=>{t.src=n.src,t.alt=n.alt,e.showModal()})}),e.addEventListener(`click`,()=>e.close()),document.querySelectorAll(`.prose pre`).forEach(e=>{let t=document.createElement(`div`);t.className=`code-wrap`,e.replaceWith(t),t.appendChild(e);let n=document.createElement(`div`);n.className=`code-bar`,n.innerHTML=`<span>${e.dataset.language&&e.dataset.language!==`plaintext`?e.dataset.language:``}</span><button type="button">複製</button>`,t.prepend(n);let r=n.querySelector(`button`);r.addEventListener(`click`,async()=>{await navigator.clipboard.writeText(e.innerText),r.textContent=`已複製`,setTimeout(()=>r.textContent=`複製`,1500)})});var n=new Map([...document.querySelectorAll(`.toc a`)].map(e=>[decodeURIComponent(e.hash.slice(1)),e])),r=new IntersectionObserver(e=>{for(let t of e)t.isIntersecting&&(n.forEach(e=>e.removeAttribute(`aria-current`)),n.get(t.target.id)?.setAttribute(`aria-current`,`true`))},{rootMargin:`0px 0px -70% 0px`});document.querySelectorAll(`.prose h2[id], .prose h3[id]`).forEach(e=>r.observe(e));</script></main><footer class="site-footer"><div class="wrap"><span>© 2026 Arthur（馮冠中）</span><span class="footer-links"><a href="https://github.com/kuanchungfeng">GitHub</a><a href="https://www.linkedin.com/in/冠中-馮-867299167">LinkedIn</a><a href="https://www.youtube.com/@iArthurFeng">YouTube</a><a href="/en/index.xml">RSS</a><a href="/en/privacy/">Privacy</a></span></div></footer><script type="module" src="/_astro/Base.astro_astro_type_script_index_0_lang.D2GNu6Kx.js"></script></body></html>
